@@ -1,0 +1,9 @@
+rust/target/
+*.exe
+konwerter_ustawienia.json
+__pycache__/
+build/
+dist/
+*.spec
+*.zip
+.konwerter_test
